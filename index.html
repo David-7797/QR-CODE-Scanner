@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Scanner</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="title">
+                <i class="fas fa-qrcode"></i>
+                QR Scanner
+            </h1>
+            <label class="theme-toggle">
+                <input type="checkbox" id="darkModeToggle">
+                <span class="toggle-slider">
+                    <i class="fas fa-moon"></i>
+                </span>
+            </label>
+        </header>
+
+        <!-- Main Card -->
+        <div class="card">
+            <!-- Scanner Section -->
+            <div class="scanner-section">
+                <div class="camera-container">
+                    <div class="camera-placeholder">
+                        <i class="fas fa-camera"></i>
+                        <p>Camera View</p>
+                    </div>
+                    <div class="scanner-overlay">
+                        <div class="scanner-frame">
+                            <div class="corner top-left"></div>
+                            <div class="corner top-right"></div>
+                            <div class="corner bottom-left"></div>
+                            <div class="corner bottom-right"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="controls">
+                    <button class="btn btn-primary">
+                        <i class="fas fa-play"></i>
+                        Start Scanning
+                    </button>
+                    <button class="btn btn-secondary">
+                        <i class="fas fa-stop"></i>
+                        Stop Scanning
+                    </button>
+                </div>
+            </div>
+
+            <!-- Result Section -->
+            <div class="result-section">
+                <div class="result-header">
+                    <i class="fas fa-check-circle success-icon"></i>
+                    <h3>QR Code Detected!</h3>
+                </div>
+                <div class="result-content">
+                    <div class="result-text">
+                        https://example.com/qr-code-content
+                    </div>
+                    <div class="result-actions">
+                        <button class="btn btn-outline">
+                            <i class="fas fa-copy"></i>
+                            Copy
+                        </button>
+                        <button class="btn btn-outline">
+                            <i class="fas fa-external-link-alt"></i>
+                            Open
+                        </button>
+                        <button class="btn btn-primary">
+                            <i class="fas fa-redo"></i>
+                            Scan Again
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Error Section -->
+            <div class="error-section">
+                <div class="error-header">
+                    <i class="fas fa-exclamation-triangle error-icon"></i>
+                    <h3>Error</h3>
+                </div>
+                <div class="error-content">
+                    <div class="error-text">
+                        Camera access denied. Please allow camera permissions.
+                    </div>
+                    <button class="btn btn-primary">
+                        <i class="fas fa-redo"></i>
+                        Try Again
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Instructions -->
+        <div class="instructions">
+            <p><i class="fas fa-info-circle"></i> Point your camera at a QR code to scan it</p>
+        </div>
+
+        <!-- Features Section -->
+        <div class="features">
+            <h2>Features</h2>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Mobile Friendly</h3>
+                    <p>Works perfectly on all devices</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Fast Scanning</h3>
+                    <p>Instant QR code detection</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Secure</h3>
+                    <p>Your data stays private</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-palette"></i>
+                    <h3>Beautiful Design</h3>
+                    <p>Modern and elegant interface</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
